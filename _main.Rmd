@@ -14,73 +14,139 @@ github-repo: adiazescobar/libro-econometria
 # Información general {#informacion-general .unnumbered}
 | Campo | Detalle |
 |-------|---------|
-| **Curso** | Econometría Avanzada (Cod 1420) |
-| **Docente** | Ana María Díaz |
-| **Oficina / Atención** | Séptimo piso Edificio 20 \| Lunes 9–11 a.m. (o por Teams) \| [Programación en línea](https://outlook.office.com/book/HorariodeAtencion1@javeriana.edu.co/?ismsaljsauthenabled) |
-| **Sitio web** | <http://adiazescobar.com> |
+| **Curso** | Econometría II |
+| **Periodo** | 2027-1 |
+| **Docente** | Ana María Díaz |
+| **Oficina / Atención** | Séptimo piso Edificio 20 \| Lunes 9–11 a.m. (o por Teams) \| [Programación en línea](https://outlook.office.com/book/HorariodeAtencion1@javeriana.edu.co/?ismsaljsauthenabled) |
+| **Sitio web** | <https://www.adiazescobar.com> |
 | **Correo** | <a.diaze@javeriana.edu.co> |
-| **Prerequisito** | Econometría I |
-| **Horario de clase** | Martes y Jueves 11:00–13:00 \| Salones 2‑207 (Ma) y 67‑303 (Ju) |
-| **Monitor** | Sophia Aristizabal — horarios y oficina por definir |
+| **Prerrequisito** | Econometría I |
+| **Horario de clase** | Martes y jueves (por confirmar) \| Salón por confirmar |
+| **Monitoría** | Por definir. En la monitoría se aprende Stata. |
 
 ## Descripción del curso {#descripcion-del-curso .unnumbered}
-El objetivo principal es proporcionar herramientas para el análisis econométrico de datos de corte transversal, series de tiempo y panel. Se revisa el modelo clásico de regresión lineal, las consecuencias de violar sus supuestos, modelos para variables dependientes discretas o limitadas y técnicas básicas de series de tiempo y panel. Al finalizar, el estudiante podrá ejecutar regresiones múltiples, diagnosticar problemas comunes y aplicar soluciones apropiadas.
+El curso proporciona las herramientas para el análisis econométrico de datos de corte transversal y una introducción a las series de tiempo. El estudiante revisa los fundamentos del modelo clásico de regresión lineal, en notación de sumas y matricial; estudia las consecuencias de violar cada uno de sus supuestos y cómo detectarlas y corregirlas; aprende a estimar modelos con variables instrumentales y con variable dependiente binaria, y a analizar series de tiempo estacionarias. Stata es el programa del curso y se aprende en las monitorías.
+
+## Resultados de aprendizaje {#resultados-aprendizaje .unnumbered}
+Al terminar el curso, el estudiante estará en capacidad de:
+
+1. Derivar el estimador de MCO y sus propiedades, en sumas y en matrices, y explicar qué supuesto sostiene cada propiedad.
+2. Leer e interpretar una salida de Stata que no ha visto antes: magnitudes, unidades, errores estándar, pruebas y ajuste.
+3. Diagnosticar en un análisis concreto la violación de un supuesto (multicolinealidad, heterocedasticidad, endogeneidad), anticipar su consecuencia y proponer el remedio.
+4. Estimar e interpretar modelos de variables instrumentales, de probabilidad lineal, logit y probit, y modelos básicos de series de tiempo.
+5. Construir una base de datos propia cruzando fuentes, formular una pregunta original y defender en vivo su estimación e interpretación.
 
 ## Material bibliográfico {#material-bibliografico .unnumbered}
 ### Libro obligatorio {.unnumbered}
-- Verbeek, Marno (2004). *A Guide to Modern Econometrics*. Wiley.
+- Verbeek, Marno (2004). *A Guide to Modern Econometrics*. Wiley.
 
 ### Libros recomendados {.unnumbered}
-1. Greene, William (2003). *Econometric Analysis*. Prentice Hall.  
-2. Wooldridge, Jeffrey (2003). *Introductory Econometrics: A Modern Approach*. Thomson.  
-3. Wooldridge, Jeffrey (2002). *Econometric Analysis of Cross Section and Panel Data*. MIT Press.  
-4. Montenegro, Álvaro (2009). *Series de Tiempo*. Javegraf, PUJ.  
-5. Stock, J. & Watson, M. (2006). *Introduction to Econometrics*. Addison‑Wesley.  
-6. Hayashi, Fumio (2000). *Econometrics*. Princeton UP.  
-7. Angrist, J.D. & Pischke, J.S. (2009). *Mostly Harmless Econometrics*. Princeton UP.  
-8. Cameron, A.C. & Trivedi, P.K. (2009). *Microeconometrics Using Stata*. Stata Press.  
-9. *Stata 11 Time Series Reference Manual*. Stata Press.  
-10. Rosales R. et al. (2010). *Fundamentos de Econometría Intermedia*. CEDE.
+1. Greene, William (2003). *Econometric Analysis*. Prentice Hall.  
+2. Wooldridge, Jeffrey (2003). *Introductory Econometrics: A Modern Approach*. Thomson.  
+3. Wooldridge, Jeffrey (2002). *Econometric Analysis of Cross Section and Panel Data*. MIT Press.  
+4. Stock, J. & Watson, M. (2006). *Introduction to Econometrics*. Addison‑Wesley.  
+5. Hayashi, Fumio (2000). *Econometrics*. Princeton UP.  
+6. Angrist, J.D. & Pischke, J.S. (2009). *Mostly Harmless Econometrics*. Princeton UP.  
+7. Cameron, A.C. & Trivedi, P.K. (2009). *Microeconometrics Using Stata*. Stata Press.  
+8. Montenegro, Álvaro (2009). *Series de Tiempo*. Javegraf, PUJ.
 
 ## Evaluación {#evaluacion .unnumbered}
 | Porcentaje | Actividad |
 |-----------:|-----------|
-| 25 % | Parcial 1 teórico |
-| 25 % | Parcial 2 teórico |
-| 3 %  | Talleres en clase |
-| 7 %  | Monitorías |
-| 15 % | Trabajo final |
-| 25 % | Examen final |
-| +0.5 (para el mejor) | Video‑bono examen final |
+| 25 % | Parcial 1 (semana 5) · presencial, sin dispositivos |
+| 25 % | Parcial 2 (semana 11) · presencial, sin dispositivos |
+| 25 % | Examen final · presencial, sin dispositivos, acumulativo |
+| 15 % | Batalla de ideas con datos · ronda de ideas (30 %) y batalla final (70 %), ambas en vivo |
+| 7 %  | Monitorías · Stata |
+| 3 %  | Talleres y actividades de clase |
 
-Los exámenes son con libro cerrado y sin dispositivos electrónicos. El incumplimiento se sanciona según el reglamento de la universidad. Trabajo Final: - Primera entrega: 10% (Presentación de la idea) - Segunda entrega: 20% (Introducción + Descriptiva + Metodología) - Documento final: 30% - Sustentación: 40% (Presentación & preguntas)
+### Cómo se evalúa y por qué {.unnumbered}
+Las calificaciones de este curso deben reflejar lo que cada estudiante sabe hacer, use o no herramientas de inteligencia artificial (IA) mientras estudia. Por eso el 90 % de la nota se obtiene en actividades presenciales e individuales: los tres exámenes y la defensa en vivo de la batalla de ideas. Lo que se prepara fuera del aula se puede trabajar con IA, pero su calificación depende de que el estudiante lo explique y lo defienda sin ayuda.
+
+**Exámenes.** Los parciales y el final son con libro cerrado y está estrictamente prohibido el uso de cualquier dispositivo electrónico: calculadoras, teléfonos, tabletas, relojes inteligentes, audífonos y similares. Cada examen tiene tres componentes:
+
+- **Fundamentos:** derivaciones y demostraciones del modelo de regresión.
+- **Problemas nuevos:** salidas o situaciones que el estudiante no ha visto en clase, que debe interpretar, diagnosticar y resolver.
+- **Stata en papel:** lo aprendido en monitoría se evalúa sin computador. El estudiante lee una salida, predice qué produce un comando o un do-file corto y encuentra el error en un código.
+
+**Monitorías (7 %).** En la monitoría se aprende Stata. La asistencia y la participación en los ejercicios de cada sesión se califican, y lo aprendido allí entra en los parciales.
+
+**Talleres y actividades de clase (3 %).** Ejercicios en clase, pausas y actividades en EconDuo. Los talleres por tema (*problem sets*) no se califican: son práctica para los exámenes.
+
+## Reglas sobre el uso de inteligencia artificial {#reglas-ia .unnumbered}
+La regla general es una sola: **quien entrega responde por cada número y cada afirmación**. Si un estudiante no puede explicar en vivo algo que entregó, esa parte no cuenta. Usar IA donde no está permitida, o presentar como propio un trabajo que no se puede explicar, se trata según el reglamento de estudiantes.
+
+| Actividad | ¿Se permite IA? | Propósito |
+|-----------|-----------------|-----------|
+| Parciales y examen final | **No** (sin dispositivos) | Verificar el dominio individual de los fundamentos y la capacidad de resolver problemas nuevos. |
+| Talleres por tema (*problem sets*) | **Sí**, libre | Practicar. Lo que importa se verifica en los exámenes. |
+| Monitorías | **Sí**, como apoyo | Aprender Stata. El código se evalúa en papel en los parciales, así que conviene entender cada línea. |
+| Actividades de clase y EconDuo | Según la actividad; se indica al inicio | Algunas buscan razonar sin ayuda; otras, usar herramientas. |
+| Batalla: preparación fuera del aula (buscar y cruzar bases, programar, estimar) | **Sí**, declarando su uso | Programar y depurar con IA es una habilidad legítima. |
+| Batalla: ronda de ideas y batalla final | **No** | Defender en vivo, con lo que cada estudiante sabe, la pregunta, la base y los resultados. |
+
+**Declaración de uso.** Con cada entrega de la batalla, el grupo incluye un párrafo que indica qué herramientas de IA usó y para qué (buscar fuentes, escribir código, depurar errores, redactar). Declarar el uso no baja la nota; ocultarlo es falta.
+
+## Batalla de ideas con datos (15 %) {#batalla-ideas .unnumbered}
+**La regla de oro: una base sola no responde nada.** Todos los grupos parten de la misma base, IMDb ([datos no comerciales](https://developer.imdb.com/non-commercial-datasets/): títulos, calificaciones, votos, géneros, duración, y quién trabajó en cada película). Cada grupo debe **cruzarla con otra base que nadie haya unido antes** y responder con ese cruce una pregunta interesante. Lo difícil, y lo que se califica, es escoger la pregunta, armar el cruce, conocer la base a fondo y leer bien los resultados. Eso no lo resuelve una IA por usted.
+
+**Ejemplos que ya están hechos** (sirven para inspirarse, no para copiarlos: replicar uno no gana la batalla):
+
+- IMDb + clima del fin de semana de estreno: ¿ver una película arrastra a otros a verla? (Gilchrist y Sands, 2016, *Journal of Political Economy*).
+- IMDb + crimen: ¿las películas violentas sacan a los agresores de la calle? (Dahl y DellaVigna, 2009, *Quarterly Journal of Economics*).
+- IMDb + un escándalo con fecha: ¿cambian las contrataciones de mujeres en la red de colaboradores de Harvey Weinstein después de #MeToo? (Luo y Zhang, 2022, *Management Science*).
+- IMDb + premios: ¿una nominación al Óscar cambia los votos o la calificación? Aquí el reto es separar el premio de la calidad de la película.
+
+Otras posibilidades para el cruce: taquilla y estrenos en Colombia, festivos, clima, datos abiertos ([datos.gov.co](https://www.datos.gov.co)), búsquedas en internet, música, deportes o cualquier fuente con fechas, lugares o nombres que permitan unirla a IMDb.
+
+**Grupos:** de dos o tres estudiantes, conformados en la semana 2.
+
+**Ronda de ideas (30 % de la batalla, semana 6, presencial).** Cada grupo tiene tres minutos y una diapositiva para presentar la base cruzada, la pregunta y por qué no es obvia, y evidencia de que el cruce funciona: cuántos títulos logró unir y qué se perdió en el camino. Los demás grupos preguntan y votan. La profesora puede pedir cambiar la pregunta o el cruce.
+
+**Batalla final (70 % de la batalla, semanas 15 y 16, presencial).** Cada grupo presenta su hallazgo en ocho minutos: la pregunta, el cruce, las estimaciones con las herramientas del curso y su interpretación. Un grupo rival, asignado por sorteo, lo critica durante tres minutos, y el grupo responde. Después la profesora hace preguntas **individuales** sobre la base y el código. Por ejemplo: «abra la base y muéstreme la observación más rara», «¿cuántas observaciones perdió y por qué?» o «¿qué pasa si quita este control?». La respuesta individual puede subir o bajar la nota de cada integrante.
+
+**Entrega previa a la batalla final** (Teams, 48 horas antes): base cruzada, do-file que la construye desde las fuentes originales y log de Stata que reproduce cada número presentado, más la declaración de uso de IA.
+
+| Criterio | Qué se evalúa |
+|----------|---------------|
+| Pregunta | Original, clara y que importe a alguien más que al grupo. |
+| Cruce | Bien construido y documentado; el grupo conoce sus pérdidas y problemas. |
+| Estimación | Usa las herramientas del curso de forma correcta y justificada. |
+| Interpretación | Magnitudes con unidades, incertidumbre y alcance de lo que se puede concluir. |
+| Defensa | Responde a las críticas del grupo rival y a las preguntas individuales. |
+
+El curso no exige identificar efectos causales: eso se estudia en Econometría Avanzada. Una pregunta interesante bien estimada y bien leída gana. Un grupo que llegue a un argumento causal creíble, por ejemplo con un instrumento defendible, recibe puntos adicionales.
 
 ## Programa semanal {.unnumbered}
-| Semana | Tema principal | Lecturas clave |
+| Semana | Tema principal | Lecturas (Verbeek) |
 |:------:|---------------|---------------|
-| **1** | Supuestos del MCRL | Verbeek cap. 1‑2 (oblig.)  \| Hayashi cap. 1; Wooldridge cap. 1‑2 (opc.) |
-| **2** | Regresión simple vs múltiple; Teorema FWL | Verbeek cap. 1‑2  \| *The Stata Journal* (2013) 13(1): 92‑106 |
-| **3** | Propiedades de MCO en muestras finitas; Teorema Gauss‑Markov | Verbeek cap. 2 |
-| **4** | Inferencia y predicción; Propiedades asintóticas de MCO | Verbeek cap. 3 |
+| | **Módulo 1: El modelo clásico de regresión lineal** | |
+| **1** | Repaso: modelo poblacional y muestral, estimadores, sesgo, varianza y error cuadrático medio. MCO en notación de sumas. | Caps. 1 y 2 |
+| **2** | Álgebra matricial para econometría. Supuestos del modelo clásico. *Conformación de grupos de la batalla.* | Cap. 2 |
+| **3** | Estimación matricial de MCO. Regresión simple frente a múltiple. Teorema de Frisch-Waugh-Lovell. | Cap. 2 \| *The Stata Journal* (2013) 13(1): 92‑106 |
+| **4** | Propiedades en muestras finitas: insesgadez, varianza, teorema de Gauss-Markov. | Cap. 2 |
 | **5** | **Primer parcial** | — |
-| **6** | No linealidad; Multicolinealidad | Verbeek cap. 3‑4 |
-| **7** | Heterocedasticidad | Verbeek cap. 4 |
-| **8** | Endogeneidad: simultaneidad, omitidas, medición | Verbeek cap. 5 |
-| **9** | Variables instrumentales, MCO2E, GMM | Verbeek cap. 5 |
-| **10** | Modelos LPM, logit y probit | Verbeek cap. 7 |
-| **11** | Máximo verosimilitud; DID, RD, duración, cuantílica (opc.) | — |
-| **12** | Semana Santa / Receso | — |
-| **13** | **Segundo parcial** | — |
-| **14** | Series de tiempo: conceptos básicos | Verbeek cap. 8 |
-| **15** | AR, MA y VAR estacionarios | Verbeek cap. 9 |
-| **16** | Datos de panel: pooled, between, FE, RE | Verbeek cap. 10 |
+| | **Módulo 2: Inferencia y violación de supuestos** | |
+| **6** | Pruebas t y F, restricciones lineales. Consistencia y normalidad asintótica. **Ronda de ideas.** | Caps. 2 y 3 |
+| **7** | Formas funcionales y no linealidad. Multicolinealidad. | Caps. 3 y 4 |
+| **8** | Heterocedasticidad: consecuencias, pruebas y errores estándar robustos. | Cap. 4 |
+| **9** | Endogeneidad: variable omitida, error de medición y simultaneidad. | Cap. 5 |
+| **10** | Variables instrumentales y mínimos cuadrados en dos etapas. | Cap. 5 |
+| **11** | **Segundo parcial** | — |
+| | **Módulo 3: Variable dependiente binaria** | |
+| **12** | Modelo de probabilidad lineal. Logit y probit. Estimación por máxima verosimilitud. | Cap. 7 |
+| **13** | Efectos marginales. Introducción a diferencias en diferencias. | Cap. 7 |
+| | **Módulo 4: Series de tiempo** | |
+| **14** | Conceptos básicos: estacionariedad, autocorrelación, estacionalidad. | Cap. 8 |
+| **15** | Modelos AR, MA y ARMA. Raíz unitaria y prueba de Dickey-Fuller. **Batalla final.** | Caps. 8 y 9 |
+| **16** | Repaso integrador. **Batalla final.** | — |
 | **17** | **Examen final** | — |
 
 ## Recursos adicionales {.unnumbered}
-- [Ben Lambert – Econometrics on YouTube](https://www.youtube.com/playlist?list=PLwJRxp3blEvZyQBTTOMFRP_TDaSdly3gU)  
+- [Ben Lambert – Econometrics on YouTube](https://www.youtube.com/playlist?list=PLwJRxp3blEvZyQBTTOMFRP_TDaSdly3gU)  
 - [Mastering Econometrics (MRU)](https://mru.org/mastering-econometrics)  
 - [AEA *Journal of Economic Perspectives* – Classroom](https://www.aeaweb.org/journals/jep/classroom)  
-- [Google Dataset Search](https://toolbox.google.com/datasetsearch)  
+- [Google Dataset Search](https://datasetsearch.research.google.com/)  
 - [Stata Cheat Sheets](https://geocenter.github.io/StataTraining/pdf/AllCheatSheets.pdf)  
 - [Seeing Theory – Visual Probability](https://seeing-theory.brown.edu)
 
@@ -88,10 +154,7 @@ Los exámenes son con libro cerrado y sin dispositivos electrónicos. El incumpl
 Este curso da la bienvenida a personas de todas las edades, orígenes, creencias, etnias, géneros, identidades, orientaciones sexuales y capacidades. Se espera un ambiente respetuoso e inclusivo.
 
 ## Integridad académica {#integridad-academica .unnumbered}
-La Universidad Javeriana fomenta la honestidad y establece sanciones por fraude o plagio según el reglamento de estudiantes. Cualquier uso no autorizado de materiales durante evaluaciones se considera falta grave.
-
-
-
+La Universidad Javeriana fomenta la honestidad y establece sanciones por fraude o plagio según el reglamento de estudiantes. Cualquier uso no autorizado de materiales durante evaluaciones se considera falta grave, lo que incluye el uso de inteligencia artificial donde este programa no la permite.
 
 ```{r include=FALSE}
 # automatically create a bib database for R packages
