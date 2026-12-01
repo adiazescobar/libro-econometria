@@ -258,7 +258,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </table>
 <div id="descripcion-del-curso" class="section level2 unnumbered hasAnchor">
 <h2>Descripción del curso<a href="index.html#descripcion-del-curso" class="anchor-section" aria-label="Anchor link to header"></a></h2>
-<p>El curso proporciona las herramientas para el análisis econométrico de datos de corte transversal y una introducción a las series de tiempo. El estudiante revisa los fundamentos del modelo clásico de regresión lineal, en notación de sumas y matricial; estudia las consecuencias de violar cada uno de sus supuestos y cómo detectarlas y corregirlas; aprende a estimar modelos con variables instrumentales y con variable dependiente binaria, y a analizar series de tiempo estacionarias. Stata es el programa del curso y se aprende en las monitorías.</p>
+<p>El curso proporciona las herramientas para el análisis econométrico de datos de corte transversal una introducción a las series de tiempo y a los datos de panel. El estudiante revisa los fundamentos del modelo clásico de regresión lineal, en notación de sumas y matricial; estudia las consecuencias de violar cada uno de sus supuestos y cómo detectarlas y corregirlas; aprende a estimar modelos con variables instrumentales y con variable dependiente binaria, a analizar series de tiempo estacionarias y a estimar modelos con datos de panel. Stata es el programa del curso y se aprende en las monitorías.</p>
 </div>
 <div id="resultados-aprendizaje" class="section level2 unnumbered hasAnchor">
 <h2>Resultados de aprendizaje<a href="index.html#resultados-aprendizaje" class="anchor-section" aria-label="Anchor link to header"></a></h2>
@@ -267,7 +267,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <li>Derivar el estimador de MCO y sus propiedades, en sumas y en matrices, y explicar qué supuesto sostiene cada propiedad.</li>
 <li>Leer e interpretar una salida de Stata que no ha visto antes: magnitudes, unidades, errores estándar, pruebas y ajuste.</li>
 <li>Diagnosticar en un análisis concreto la violación de un supuesto (multicolinealidad, heterocedasticidad, endogeneidad), anticipar su consecuencia y proponer el remedio.</li>
-<li>Estimar e interpretar modelos de variables instrumentales, de probabilidad lineal, logit y probit, y modelos básicos de series de tiempo.</li>
+<li>Estimar e interpretar modelos de variables instrumentales, de probabilidad lineal, logit y probit, modelos básicos de series de tiempo y modelos de efectos fijos y aleatorios con datos de panel.</li>
 <li>Construir una base de datos propia cruzando fuentes, formular una pregunta original y defender en vivo su estimación e interpretación.</li>
 </ol>
 </div>
@@ -316,7 +316,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <tbody>
 <tr class="odd">
 <td align="right">25 %</td>
-<td>Parcial 1 (semana 5) · presencial, sin dispositivos</td>
+<td>Parcial 1 (semana 4) · presencial, sin dispositivos</td>
 </tr>
 <tr class="even">
 <td align="right">25 %</td>
@@ -417,7 +417,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <p>Otras posibilidades para el cruce: taquilla y estrenos en Colombia, festivos, clima, datos abiertos (<a href="https://www.datos.gov.co">datos.gov.co</a>), búsquedas en internet, música, deportes o cualquier fuente con fechas, lugares o nombres que permitan unirla a IMDb.</p>
 <p><strong>Grupos:</strong> de dos o tres estudiantes, conformados en la semana 2.</p>
 <p><strong>Ronda de ideas (30 % de la batalla, semana 6, presencial).</strong> Cada grupo tiene tres minutos y una diapositiva para presentar la base cruzada, la pregunta y por qué no es obvia, y evidencia de que el cruce funciona: cuántos títulos logró unir y qué se perdió en el camino. Los demás grupos preguntan y votan. La profesora puede pedir cambiar la pregunta o el cruce.</p>
-<p><strong>Batalla final (70 % de la batalla, semanas 15 y 16, presencial).</strong> Cada grupo presenta su hallazgo en ocho minutos: la pregunta, el cruce, las estimaciones con las herramientas del curso y su interpretación. Un grupo rival, asignado por sorteo, lo critica durante tres minutos, y el grupo responde. Después la profesora hace preguntas <strong>individuales</strong> sobre la base y el código. Por ejemplo: «abra la base y muéstreme la observación más rara», «¿cuántas observaciones perdió y por qué?» o «¿qué pasa si quita este control?». La respuesta individual puede subir o bajar la nota de cada integrante.</p>
+<p><strong>Batalla final (70 % de la batalla, semana 16, presencial).</strong> Cada grupo presenta su hallazgo en ocho minutos: la pregunta, el cruce, las estimaciones con las herramientas del curso y su interpretación. Un grupo rival, asignado por sorteo, lo critica durante tres minutos, y el grupo responde. Después la profesora hace preguntas <strong>individuales</strong> sobre la base y el código. Por ejemplo: «abra la base y muéstreme la observación más rara», «¿cuántas observaciones perdió y por qué?» o «¿qué pasa si quita este control?». La respuesta individual puede subir o bajar la nota de cada integrante.</p>
 <p><strong>Entrega previa a la batalla final</strong> (Teams, 48 horas antes): base cruzada, do-file que la construye desde las fuentes originales y log de Stata que reproduce cada número presentado, más la declaración de uso de IA.</p>
 <table>
 <colgroup>
@@ -478,102 +478,102 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </tr>
 <tr class="even">
 <td align="center"><strong>1</strong></td>
-<td>Repaso: modelo poblacional y muestral, estimadores, sesgo, varianza y error cuadrático medio. MCO en notación de sumas.</td>
+<td>S1. Repaso: modelo poblacional y muestral, estimadores, sesgo, varianza y error cuadrático medio. S2. MCO en notación de sumas.</td>
 <td>Caps. 1 y 2</td>
 </tr>
 <tr class="odd">
 <td align="center"><strong>2</strong></td>
-<td>Álgebra matricial para econometría. Supuestos del modelo clásico. <em>Conformación de grupos de la batalla.</em></td>
+<td>S3. Álgebra matricial para econometría. S4. Supuestos del modelo clásico. <em>Conformación de grupos de la batalla.</em></td>
 <td>Cap. 2</td>
 </tr>
 <tr class="even">
 <td align="center"><strong>3</strong></td>
-<td>Estimación matricial de MCO. Regresión simple frente a múltiple. Teorema de Frisch-Waugh-Lovell.</td>
-<td>Cap. 2 | <em>The Stata Journal</em> (2013) 13(1): 92‑106</td>
+<td>S5. Estimación matricial de MCO. S6. Teorema de Frisch-Waugh-Lovell.</td>
+<td>Cap. 2; Stata Journal (2013) 13(1)</td>
 </tr>
 <tr class="odd">
 <td align="center"><strong>4</strong></td>
-<td>Propiedades en muestras finitas: insesgadez, varianza, teorema de Gauss-Markov.</td>
+<td>S7. Propiedades en muestras finitas: insesgadez, varianza y teorema de Gauss-Markov. <strong>Primer parcial.</strong></td>
 <td>Cap. 2</td>
 </tr>
 <tr class="even">
-<td align="center"><strong>5</strong></td>
-<td><strong>Primer parcial</strong></td>
-<td>—</td>
-</tr>
-<tr class="odd">
 <td align="center"></td>
 <td><strong>Módulo 2: Inferencia y violación de supuestos</strong></td>
 <td></td>
 </tr>
+<tr class="odd">
+<td align="center"><strong>5</strong></td>
+<td>S8. Pruebas t y F. S9. Restricciones lineales.</td>
+<td>Caps. 2 y 3</td>
+</tr>
 <tr class="even">
 <td align="center"><strong>6</strong></td>
-<td>Pruebas t y F, restricciones lineales. Consistencia y normalidad asintótica. <strong>Ronda de ideas.</strong></td>
-<td>Caps. 2 y 3</td>
+<td>S10. Consistencia y normalidad asintótica. <strong>Ronda de ideas.</strong></td>
+<td>Cap. 2</td>
 </tr>
 <tr class="odd">
 <td align="center"><strong>7</strong></td>
-<td>Formas funcionales y no linealidad. Multicolinealidad.</td>
+<td>S11. Formas funcionales y multicolinealidad. S12. Heterocedasticidad: consecuencias y pruebas.</td>
 <td>Caps. 3 y 4</td>
 </tr>
 <tr class="even">
 <td align="center"><strong>8</strong></td>
-<td>Heterocedasticidad: consecuencias, pruebas y errores estándar robustos.</td>
-<td>Cap. 4</td>
+<td>S13. Heterocedasticidad: errores estándar robustos y MCG factibles. S14. Endogeneidad: variable omitida, error de medición y simultaneidad.</td>
+<td>Caps. 4 y 5</td>
 </tr>
 <tr class="odd">
 <td align="center"><strong>9</strong></td>
-<td>Endogeneidad: variable omitida, error de medición y simultaneidad.</td>
-<td>Cap. 5</td>
+<td><em>Receso de Semana Santa (la semana exacta depende del calendario académico).</em></td>
+<td>—</td>
 </tr>
 <tr class="even">
 <td align="center"><strong>10</strong></td>
-<td>Variables instrumentales y mínimos cuadrados en dos etapas.</td>
+<td>S15. Variables instrumentales y mínimos cuadrados en dos etapas. S16. Monte Carlo y diagnóstico de instrumentos.</td>
 <td>Cap. 5</td>
 </tr>
 <tr class="odd">
 <td align="center"><strong>11</strong></td>
-<td><strong>Segundo parcial</strong></td>
-<td>—</td>
+<td><strong>Segundo parcial.</strong> S17. Modelo de probabilidad lineal; logit y probit por máxima verosimilitud.</td>
+<td>Cap. 7</td>
 </tr>
 <tr class="even">
 <td align="center"></td>
-<td><strong>Módulo 3: Variable dependiente binaria</strong></td>
+<td><strong>Módulo 3: Variable dependiente binaria y series de tiempo</strong></td>
 <td></td>
 </tr>
 <tr class="odd">
 <td align="center"><strong>12</strong></td>
-<td>Modelo de probabilidad lineal. Logit y probit. Estimación por máxima verosimilitud.</td>
-<td>Cap. 7</td>
+<td>S18. Efectos marginales. S19. Series de tiempo: estacionariedad y autocorrelación.</td>
+<td>Caps. 7 y 8</td>
 </tr>
 <tr class="even">
 <td align="center"><strong>13</strong></td>
-<td>Efectos marginales. Introducción a diferencias en diferencias.</td>
-<td>Cap. 7</td>
+<td>S20. Modelos AR, MA y ARMA. S21. Raíz unitaria y prueba de Dickey-Fuller.</td>
+<td>Caps. 8 y 9</td>
 </tr>
 <tr class="odd">
 <td align="center"></td>
-<td><strong>Módulo 4: Series de tiempo</strong></td>
+<td><strong>Módulo 4: Datos de panel</strong></td>
 <td></td>
 </tr>
 <tr class="even">
 <td align="center"><strong>14</strong></td>
-<td>Conceptos básicos: estacionariedad, autocorrelación, estacionalidad.</td>
-<td>Cap. 8</td>
+<td>S22. Ejercicio integrador de series de tiempo. S23. Datos de panel: estimadores agrupado, entre grupos y de efectos fijos.</td>
+<td>Caps. 9 y 10</td>
 </tr>
 <tr class="odd">
 <td align="center"><strong>15</strong></td>
-<td>Modelos AR, MA y ARMA. Raíz unitaria y prueba de Dickey-Fuller. <strong>Batalla final.</strong></td>
-<td>Caps. 8 y 9</td>
+<td>S24. Efectos aleatorios y prueba de Hausman. S25. Ejercicio de panel en Stata.</td>
+<td>Cap. 10</td>
 </tr>
 <tr class="even">
 <td align="center"><strong>16</strong></td>
-<td>Repaso integrador. <strong>Batalla final.</strong></td>
+<td><strong>Batalla final</strong> (dos sesiones).</td>
 <td>—</td>
 </tr>
 <tr class="odd">
 <td align="center"><strong>17</strong></td>
-<td><strong>Examen final</strong></td>
+<td><strong>Examen final.</strong></td>
 <td>—</td>
 </tr>
 </tbody>

@@ -25,7 +25,7 @@ github-repo: adiazescobar/libro-econometria
 | **Monitoría** | Por definir. En la monitoría se aprende Stata. |
 
 ## Descripción del curso {#descripcion-del-curso .unnumbered}
-El curso proporciona las herramientas para el análisis econométrico de datos de corte transversal y una introducción a las series de tiempo. El estudiante revisa los fundamentos del modelo clásico de regresión lineal, en notación de sumas y matricial; estudia las consecuencias de violar cada uno de sus supuestos y cómo detectarlas y corregirlas; aprende a estimar modelos con variables instrumentales y con variable dependiente binaria, y a analizar series de tiempo estacionarias. Stata es el programa del curso y se aprende en las monitorías.
+El curso proporciona las herramientas para el análisis econométrico de datos de corte transversal una introducción a las series de tiempo y a los datos de panel. El estudiante revisa los fundamentos del modelo clásico de regresión lineal, en notación de sumas y matricial; estudia las consecuencias de violar cada uno de sus supuestos y cómo detectarlas y corregirlas; aprende a estimar modelos con variables instrumentales y con variable dependiente binaria, a analizar series de tiempo estacionarias y a estimar modelos con datos de panel. Stata es el programa del curso y se aprende en las monitorías.
 
 ## Resultados de aprendizaje {#resultados-aprendizaje .unnumbered}
 Al terminar el curso, el estudiante estará en capacidad de:
@@ -33,7 +33,7 @@ Al terminar el curso, el estudiante estará en capacidad de:
 1. Derivar el estimador de MCO y sus propiedades, en sumas y en matrices, y explicar qué supuesto sostiene cada propiedad.
 2. Leer e interpretar una salida de Stata que no ha visto antes: magnitudes, unidades, errores estándar, pruebas y ajuste.
 3. Diagnosticar en un análisis concreto la violación de un supuesto (multicolinealidad, heterocedasticidad, endogeneidad), anticipar su consecuencia y proponer el remedio.
-4. Estimar e interpretar modelos de variables instrumentales, de probabilidad lineal, logit y probit, y modelos básicos de series de tiempo.
+4. Estimar e interpretar modelos de variables instrumentales, de probabilidad lineal, logit y probit, modelos básicos de series de tiempo y modelos de efectos fijos y aleatorios con datos de panel.
 5. Construir una base de datos propia cruzando fuentes, formular una pregunta original y defender en vivo su estimación e interpretación.
 
 ## Material bibliográfico {#material-bibliografico .unnumbered}
@@ -53,7 +53,7 @@ Al terminar el curso, el estudiante estará en capacidad de:
 ## Evaluación {#evaluacion .unnumbered}
 | Porcentaje | Actividad |
 |-----------:|-----------|
-| 25 % | Parcial 1 (semana 5) · presencial, sin dispositivos |
+| 25 % | Parcial 1 (semana 4) · presencial, sin dispositivos |
 | 25 % | Parcial 2 (semana 11) · presencial, sin dispositivos |
 | 25 % | Examen final · presencial, sin dispositivos, acumulativo |
 | 15 % | Batalla de ideas con datos · ronda de ideas (30 %) y batalla final (70 %), ambas en vivo |
@@ -103,7 +103,7 @@ Otras posibilidades para el cruce: taquilla y estrenos en Colombia, festivos, cl
 
 **Ronda de ideas (30 % de la batalla, semana 6, presencial).** Cada grupo tiene tres minutos y una diapositiva para presentar la base cruzada, la pregunta y por qué no es obvia, y evidencia de que el cruce funciona: cuántos títulos logró unir y qué se perdió en el camino. Los demás grupos preguntan y votan. La profesora puede pedir cambiar la pregunta o el cruce.
 
-**Batalla final (70 % de la batalla, semanas 15 y 16, presencial).** Cada grupo presenta su hallazgo en ocho minutos: la pregunta, el cruce, las estimaciones con las herramientas del curso y su interpretación. Un grupo rival, asignado por sorteo, lo critica durante tres minutos, y el grupo responde. Después la profesora hace preguntas **individuales** sobre la base y el código. Por ejemplo: «abra la base y muéstreme la observación más rara», «¿cuántas observaciones perdió y por qué?» o «¿qué pasa si quita este control?». La respuesta individual puede subir o bajar la nota de cada integrante.
+**Batalla final (70 % de la batalla, semana 16, presencial).** Cada grupo presenta su hallazgo en ocho minutos: la pregunta, el cruce, las estimaciones con las herramientas del curso y su interpretación. Un grupo rival, asignado por sorteo, lo critica durante tres minutos, y el grupo responde. Después la profesora hace preguntas **individuales** sobre la base y el código. Por ejemplo: «abra la base y muéstreme la observación más rara», «¿cuántas observaciones perdió y por qué?» o «¿qué pasa si quita este control?». La respuesta individual puede subir o bajar la nota de cada integrante.
 
 **Entrega previa a la batalla final** (Teams, 48 horas antes): base cruzada, do-file que la construye desde las fuentes originales y log de Stata que reproduce cada número presentado, más la declaración de uso de IA.
 
@@ -121,26 +121,26 @@ El curso no exige identificar efectos causales: eso se estudia en Econometría A
 | Semana | Tema principal | Lecturas (Verbeek) |
 |:------:|---------------|---------------|
 | | **Módulo 1: El modelo clásico de regresión lineal** | |
-| **1** | Repaso: modelo poblacional y muestral, estimadores, sesgo, varianza y error cuadrático medio. MCO en notación de sumas. | Caps. 1 y 2 |
-| **2** | Álgebra matricial para econometría. Supuestos del modelo clásico. *Conformación de grupos de la batalla.* | Cap. 2 |
-| **3** | Estimación matricial de MCO. Regresión simple frente a múltiple. Teorema de Frisch-Waugh-Lovell. | Cap. 2 \| *The Stata Journal* (2013) 13(1): 92‑106 |
-| **4** | Propiedades en muestras finitas: insesgadez, varianza, teorema de Gauss-Markov. | Cap. 2 |
-| **5** | **Primer parcial** | — |
+| **1** | S1. Repaso: modelo poblacional y muestral, estimadores, sesgo, varianza y error cuadrático medio. S2. MCO en notación de sumas. | Caps. 1 y 2 |
+| **2** | S3. Álgebra matricial para econometría. S4. Supuestos del modelo clásico. *Conformación de grupos de la batalla.* | Cap. 2 |
+| **3** | S5. Estimación matricial de MCO. S6. Teorema de Frisch-Waugh-Lovell. | Cap. 2; Stata Journal (2013) 13(1) |
+| **4** | S7. Propiedades en muestras finitas: insesgadez, varianza y teorema de Gauss-Markov. **Primer parcial.** | Cap. 2 |
 | | **Módulo 2: Inferencia y violación de supuestos** | |
-| **6** | Pruebas t y F, restricciones lineales. Consistencia y normalidad asintótica. **Ronda de ideas.** | Caps. 2 y 3 |
-| **7** | Formas funcionales y no linealidad. Multicolinealidad. | Caps. 3 y 4 |
-| **8** | Heterocedasticidad: consecuencias, pruebas y errores estándar robustos. | Cap. 4 |
-| **9** | Endogeneidad: variable omitida, error de medición y simultaneidad. | Cap. 5 |
-| **10** | Variables instrumentales y mínimos cuadrados en dos etapas. | Cap. 5 |
-| **11** | **Segundo parcial** | — |
-| | **Módulo 3: Variable dependiente binaria** | |
-| **12** | Modelo de probabilidad lineal. Logit y probit. Estimación por máxima verosimilitud. | Cap. 7 |
-| **13** | Efectos marginales. Introducción a diferencias en diferencias. | Cap. 7 |
-| | **Módulo 4: Series de tiempo** | |
-| **14** | Conceptos básicos: estacionariedad, autocorrelación, estacionalidad. | Cap. 8 |
-| **15** | Modelos AR, MA y ARMA. Raíz unitaria y prueba de Dickey-Fuller. **Batalla final.** | Caps. 8 y 9 |
-| **16** | Repaso integrador. **Batalla final.** | — |
-| **17** | **Examen final** | — |
+| **5** | S8. Pruebas t y F. S9. Restricciones lineales. | Caps. 2 y 3 |
+| **6** | S10. Consistencia y normalidad asintótica. **Ronda de ideas.** | Cap. 2 |
+| **7** | S11. Formas funcionales y multicolinealidad. S12. Heterocedasticidad: consecuencias y pruebas. | Caps. 3 y 4 |
+| **8** | S13. Heterocedasticidad: errores estándar robustos y MCG factibles. S14. Endogeneidad: variable omitida, error de medición y simultaneidad. | Caps. 4 y 5 |
+| **9** | *Receso de Semana Santa (la semana exacta depende del calendario académico).* | — |
+| **10** | S15. Variables instrumentales y mínimos cuadrados en dos etapas. S16. Monte Carlo y diagnóstico de instrumentos. | Cap. 5 |
+| **11** | **Segundo parcial.** S17. Modelo de probabilidad lineal; logit y probit por máxima verosimilitud. | Cap. 7 |
+| | **Módulo 3: Variable dependiente binaria y series de tiempo** | |
+| **12** | S18. Efectos marginales. S19. Series de tiempo: estacionariedad y autocorrelación. | Caps. 7 y 8 |
+| **13** | S20. Modelos AR, MA y ARMA. S21. Raíz unitaria y prueba de Dickey-Fuller. | Caps. 8 y 9 |
+| | **Módulo 4: Datos de panel** | |
+| **14** | S22. Ejercicio integrador de series de tiempo. S23. Datos de panel: estimadores agrupado, entre grupos y de efectos fijos. | Caps. 9 y 10 |
+| **15** | S24. Efectos aleatorios y prueba de Hausman. S25. Ejercicio de panel en Stata. | Cap. 10 |
+| **16** | **Batalla final** (dos sesiones). | — |
+| **17** | **Examen final.** | — |
 
 ## Recursos adicionales {.unnumbered}
 - [Ben Lambert – Econometrics on YouTube](https://www.youtube.com/playlist?list=PLwJRxp3blEvZyQBTTOMFRP_TDaSdly3gU)  
